@@ -1,4 +1,4 @@
--- Initialize the student_db database
+--- Initialize the student_db database
 USE student_db;
 
 -- Grant privileges to the user (if not already done by environment variables)
